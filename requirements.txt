@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+statsmodels
+pydeck
+shap
+geopy
+folium
+streamlit-folium
